@@ -1,11 +1,11 @@
 The equation of motion for a damped SDoF (Single Degree of Freedom) system under given force is:
 
-M . x'' + C . x' + K . x = F
+$$ M . x'' + C . x' + K . x = F $$
 
 
 It can be shown that when we have no external force and system is subjected to ground excitation x''<sub>g</sub>, then the equation of motion turns to this form:
 
-M . x'' + C . x' + K . x = x''<sub>g</sub>
+$$ M . x'' + C . x' + K . x = x''_g $$
 
 
 Let’s say we have n SDoF systems with mass of M<sub>i</sub>, damping coefficient of C<sub>i</sub> and stiffness of K<sub>i</sub> for i’th system. Equation of motion for each system when subjected to ground excitation x''<sub>g</sub> is:
